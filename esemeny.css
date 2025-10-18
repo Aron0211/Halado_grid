@@ -1,0 +1,178 @@
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: rgb(208, 177, 217);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+}
+
+
+main {
+    display: grid;
+
+    width: 80%;
+    max-width: 900px;
+    margin: auto;
+    padding: 0; 
+    text-align: center;
+    gap: 20px; 
+}
+
+
+main img {
+    max-width: 100%;
+    border-radius: 10px;
+    .shadow-1 {
+
+
+}
+}
+
+
+
+main {
+
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+        "h h n as"   
+        "d ar ar ar"   
+        "se se se ma"  
+        "f f f f";  
+}
+
+header {
+    grid-area: h;
+    background-color: rgb(250, 215, 236);
+    background-image: url(kepek/divhatter.png);
+    background-size: cover;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+nav {
+    grid-area: n;
+    background-color: rgb(210, 161, 190);
+
+    border-radius: 10px;
+    padding: 10px 0;
+}
+
+div {
+    grid-area: d; 
+    background-color: rgb(164, 131, 160);
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 10px;
+}
+
+div img{
+    transition: transform 0.3s ease;
+    box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.966);
+}
+
+div img:hover{
+    transform: scale(1.05);
+}
+
+
+article {
+    grid-area: ar;
+    background-color: rgb(164, 131, 160);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: left;
+}
+
+aside {
+    grid-area: as;
+    background-color: rgb(164, 131, 160);
+    border-radius: 10px;
+    font-size: 10px;
+    padding: 15px;
+}
+
+aside img{
+    box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.633);
+}
+
+section {
+    grid-area: se; 
+    background-color: rgb(164, 131, 160);
+    border-radius: 10px;
+    font-size: 10px;
+    padding: 15px;
+}
+
+
+footer {
+    grid-area: f;
+    background-color: rgb(243, 215, 250);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    justify-content: space-around; 
+}
+nav li {
+    padding: 5px;
+    margin: 0;
+}
+nav a {
+    text-decoration: none;
+    color: rgb(250, 215, 246);
+    display: block;
+    padding: 5px;
+}
+nav li a:hover {
+    color: rgb(210, 161, 210);
+    background-color: rgb(250, 215, 245);
+    border-radius: 4px;
+}
+
+
+
+@media screen and (max-width: 768px) {
+    
+    main {
+        grid-template-columns: 1fr;
+        gap: 10px; 
+        width: 95%;
+        
+
+        grid-template-areas: 
+            "h"  
+            "n"  
+            "d"  
+            "ar" 
+            "se" 
+            "ma" 
+            "as" 
+            "f"; 
+    }
+    
+
+    nav ul {
+        align-items: stretch;
+    }
+
+
+    article {
+        text-align: center;
+    }
+    
+
+    aside, div, section, footer {
+        margin: 0; 
+    }
+}

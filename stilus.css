@@ -1,0 +1,161 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(217, 200, 177);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+        "h h n as"
+        "d ar ar as"
+        "se ar ar ma"
+        "f f f f";
+
+
+
+    text-align: center;
+    width: 80%;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body img{
+    max-width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+body img:hover{
+
+    transform: scale(1.05);
+}
+
+header{
+    grid-area: h;
+    background-color: antiquewhite;
+    background-image: url(kepek/divhatter.png);
+    background-size: cover;
+    border-radius: 10px;
+}
+
+
+
+nav{
+    grid-area: n;
+    background-color: rgb(210, 188, 161);
+    border-radius: 10px;
+    margin: 10px;
+}
+
+nav ul{
+    list-style-type: none;
+    text-align: center;
+
+}
+nav li{
+
+    padding: 5px;
+    margin: 5px;
+}
+nav a{
+    text-decoration: none;
+    color: antiquewhite;
+    
+}
+
+nav li a:hover{
+    color: rgb(210, 188, 161);
+    background-color: antiquewhite;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+aside{
+    grid-area: as;
+    background-color:  rgb(164, 150, 131);
+    border-radius: 10px;
+    font-size: 10px;
+}
+
+div{
+    grid-area: d;
+    background-color:  rgb(164, 150, 131);
+    border-radius: 10px;
+    margin: 20px;
+    font-size: 10px;
+}
+
+
+
+
+article{
+    grid-area: ar;
+    background-color:  rgb(164, 150, 131);
+    border-radius: 10px;
+    margin: 20px;
+    font-size: 10px;
+}
+
+section{
+    grid-area: se;
+    background-color:  rgb(164, 150, 131);
+    border-radius: 10px;
+    margin: 20px;
+    font-size: 10px;
+}
+
+main{
+    grid-area: ma;
+    background-color:  rgb(164, 150, 131);
+    border-radius: 10px;
+    margin: 20px;
+    font-size: 10px;
+}
+
+footer{
+    grid-area: f;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+@media screen and (max-width: 768px) {
+
+    body {
+        grid-template-columns: 1fr;
+
+        grid-template-areas: 
+            "h" 
+            "n"  
+            "d"  
+            "ar" 
+            "se" 
+            "ma" 
+            "as" 
+            "f"; 
+        
+        
+        width: 95%;
+        padding: 10px;
+    }
+    
+
+    nav ul {
+        display: flex; 
+        flex-direction: column; 
+    }
+    
+    
+    nav li {
+        margin: 5px 0;
+    }
+    
+   
+    aside, div, article, section, main, footer {
+        margin: 10px 0;
+    }
+}
